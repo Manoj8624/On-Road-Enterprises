@@ -1,0 +1,6 @@
+{
+    "require": {
+        "dompdf/dompdf": "*",
+        "phpmailer/phpmailer": "^7.0"
+    }
+}
